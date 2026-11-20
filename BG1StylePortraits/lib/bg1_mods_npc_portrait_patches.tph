@@ -9,19 +9,16 @@ END
 
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
-  portrait = ~SARKANI~
-  source_dir = ~party_bg1_mods~
-  cre_file_1 = ~L#SDA.cre~
-  cre_file_2 = ~L#SDA2.cre~
-END
-
-LAF CHANGE_NPC_PORTRAIT
-STR_VAR
   portrait = ~SBRAGE~
   source_dir = ~party_bg1_mods~
   cre_file_1 = ~C#BRAGE1.cre~
   cre_file_2 = ~C#BRAGES.cre~
 END
+
+COPY_EXISTING ~brage.cre~ ~override~ ~brage2.cre~ ~override~
+WRITE_ASCII 0X34 ~SBRAGEM~
+WRITE_ASCII 0x3c ~SBRAGEM~
+BUT_ONLY_IF_IT_CHANGES
 
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
@@ -181,6 +178,10 @@ STR_VAR
   source_dir = ~party_bg1_mods~
   cre_file_1 = ~C#HUSAM1.cre~
 END
+
+COPY_EXISTING ~husam.cre~ ~override~ ~husam2.cre~ ~override~
+  WRITE_ASCII 0X34 ~SHUSAMM~
+  WRITE_ASCII 0x3c ~SHUSAMM~
 
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
