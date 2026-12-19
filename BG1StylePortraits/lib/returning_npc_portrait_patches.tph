@@ -25,6 +25,7 @@ STR_VAR
   cre_file_1 = ~o#bran.cre~
   cre_file_2 = ~o#bran25.cre~
   cre_file_3 = ~7xcre5.cre~
+  cre_file_3 = ~7xbran.cre~
 END
 
 LAF CHANGE_NPC_PORTRAIT
