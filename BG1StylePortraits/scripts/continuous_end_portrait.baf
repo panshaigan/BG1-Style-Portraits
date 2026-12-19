@@ -1,0 +1,8 @@
+IF
+  Global("Continuous_BG2_%ce_name%","LOCALS",1)
+  Global("A7CEPortrait","LOCALS",0)
+THEN
+  RESPONSE #100
+    ApplySpellRES("%continuous_portrait_spell%",Myself)
+    SetGlobal("A7CEPortrait","LOCALS",1)
+END

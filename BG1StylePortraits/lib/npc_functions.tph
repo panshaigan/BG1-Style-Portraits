@@ -70,6 +70,8 @@ DEFINE_ACTION_FUNCTION CHANGE_NPC_PORTRAIT
     cre_file_7 = ""
     continous_npc_script = ""
     continous_npc_name = ""
+    ce_script = ""
+    ce_name = ""
   BEGIN
     OUTER_TEXT_SPRINT portrait_lower ~%portrait%~
     ACTION_TO_LOWER portrait_lower
@@ -89,24 +91,28 @@ DEFINE_ACTION_FUNCTION CHANGE_NPC_PORTRAIT
       END
     END
 
-    ACTION_IF (STRING_LENGTH ~%continous_npc_script%~ > 0) BEGIN
-      OUTER_TEXT_SPRINT npc_name_lower ~%continous_npc_name%~
-      ACTION_TO_LOWER npc_name_lower
-      OUTER_TEXT_SPRINT global_var ~bg2_%npc_name_lower%_portrait~
+    OUTER_SET has_mo = (STRING_LENGTH ~%continous_npc_script%~ > 0) AND FILE_EXISTS_IN_GAME ~%continous_npc_script%.BCS~
+    OUTER_SET has_ce = (STRING_LENGTH ~%ce_script%~ > 0) AND FILE_EXISTS_IN_GAME ~%ce_script%.BCS~
+    ACTION_IF has_mo OR has_ce BEGIN
       OUTER_TEXT_SPRINT continuous_portrait_spell ~%portrait%P~
+      COPY ~%MOD_FOLDER%/spells/a7_pxxx.spl~ ~override/%continuous_portrait_spell%.spl~
+        LPF ALTER_SPELL_EFFECT_RESREF
+          INT_VAR match_opcode = 107 parameter2 = 0
+          STR_VAR match_resource = ~A7PORTM~ resource = EVAL ~%portrait%M~
+        END
+        LPF ALTER_SPELL_EFFECT_RESREF
+          INT_VAR match_opcode = 107 parameter2 = 1
+          STR_VAR match_resource = ~A7PORTL~ resource = EVAL ~%portrait%L~
+        END
 
-      ACTION_IF FILE_EXISTS_IN_GAME ~%continous_npc_script%.BCS~ BEGIN
-        COPY ~%MOD_FOLDER%/spells/a7_pxxx.spl~ ~override/%continuous_portrait_spell%.spl~
-          LPF ALTER_SPELL_EFFECT_RESREF
-            INT_VAR match_opcode = 107 parameter2 = 0
-            STR_VAR match_resource = ~A7PORTM~ resource = EVAL ~%portrait%M~
-          END
-          LPF ALTER_SPELL_EFFECT_RESREF
-            INT_VAR match_opcode = 107 parameter2 = 1
-            STR_VAR match_resource = ~A7PORTL~ resource = EVAL ~%portrait%L~
-          END
-
+      ACTION_IF has_mo BEGIN
+        OUTER_TEXT_SPRINT npc_name_lower ~%continous_npc_name%~
+        ACTION_TO_LOWER npc_name_lower
+        OUTER_TEXT_SPRINT global_var ~bg2_%npc_name_lower%_portrait~
         EXTEND_TOP ~%continous_npc_script%.BCS~ ~%MOD_FOLDER%/scripts/continuous_npc_portrait.baf~ EVAL
+      END
+      ACTION_IF has_ce BEGIN
+        EXTEND_TOP ~%ce_script%.BCS~ ~%MOD_FOLDER%/scripts/continuous_end_portrait.baf~ EVAL
       END
     END
   END

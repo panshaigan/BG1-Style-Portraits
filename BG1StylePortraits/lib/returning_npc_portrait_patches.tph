@@ -3,6 +3,8 @@ INCLUDE ~%MOD_FOLDER%/lib/npc_functions.tph~
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~NAJANTI~
+  ce_script = ~C#AJAN~
+  ce_name = ~Ajantis~
   source_dir = ~party_returning~
   cre_file_1 = ~c#ajan08.cre~
   cre_file_2 = ~c#ajatob.cre~
@@ -12,6 +14,8 @@ END
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~NALORA~
+  ce_script = ~cmalora~
+  ce_name = ~Alora~
   source_dir = ~party_returning~
   cre_file_1 = ~alora09.cre~
   cre_file_2 = ~alora25.cre~
@@ -21,6 +25,8 @@ END
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~NBRANWE~
+  ce_script = ~O#BranS~
+  ce_name = ~Branwen~
   source_dir = ~party_returning~
   cre_file_1 = ~o#bran.cre~
   cre_file_2 = ~o#bran25.cre~
@@ -31,6 +37,8 @@ END
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~NCORAN~
+  ce_script = ~O#CoranS~
+  ce_name = ~Coran~
   source_dir = ~party_returning~
   cre_file_1 = ~O#Coran.cre~
   cre_file_2 = ~O#Cor25.cre~
@@ -93,6 +101,8 @@ END
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~NKIVAN~
+  ce_script = ~P#KIV01~
+  ce_name = ~Kivan~
   source_dir = ~party_returning~
   cre_file_1 = ~p#kivan.cre~
   cre_file_2 = ~7xcre73.cre~
@@ -146,6 +156,8 @@ END
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~NTIAX~
+  ce_script = ~O#TiaxS~
+  ce_name = ~Tiax~
   source_dir = ~party_returning~
   cre_file_1 = ~O#Tiax.cre~
   cre_file_2 = ~O#Tiax25.cre~
@@ -155,6 +167,8 @@ END
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~NXAN~
+  ce_script = ~O#XanS~
+  ce_name = ~Xan~
   source_dir = ~party_returning~
   cre_file_1 = ~O#Xan09.cre~
   cre_file_2 = ~O#Xan25.cre~
@@ -182,6 +196,8 @@ END
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~NYESLIC~
+  ce_script = ~LK#YESL~
+  ce_name = ~Yeslick~
   source_dir = ~party_returning~
   cre_file_1 = ~lk#yesl.cre~
   cre_file_2 = ~lk#yes25.cre~

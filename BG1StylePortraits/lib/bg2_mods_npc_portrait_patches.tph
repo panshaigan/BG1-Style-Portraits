@@ -136,6 +136,8 @@ END
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~SNISRA~
+  ce_script = ~RH#ISR~
+  ce_name = ~Isra~
   source_dir = ~party_bg2_mods~
   cre_file_1 = ~rh#isr..cre~
   cre_file_2 = ~rh#is25.cre~
