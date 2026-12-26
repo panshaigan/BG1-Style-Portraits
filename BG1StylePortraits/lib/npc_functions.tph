@@ -72,6 +72,8 @@ DEFINE_ACTION_FUNCTION CHANGE_NPC_PORTRAIT
     continous_npc_name = ""
     ce_script = ""
     ce_name = ""
+    ce_override = ""
+    ce_actor = ""
   BEGIN
     OUTER_TEXT_SPRINT portrait_lower ~%portrait%~
     ACTION_TO_LOWER portrait_lower
@@ -93,7 +95,10 @@ DEFINE_ACTION_FUNCTION CHANGE_NPC_PORTRAIT
 
     OUTER_SET has_mo = (STRING_LENGTH ~%continous_npc_script%~ > 0) AND FILE_EXISTS_IN_GAME ~%continous_npc_script%.BCS~
     OUTER_SET has_ce = (STRING_LENGTH ~%ce_script%~ > 0) AND FILE_EXISTS_IN_GAME ~%ce_script%.BCS~
-    ACTION_IF has_mo OR has_ce BEGIN
+    // Newer Continuous_End reunions pair a BG1 actor with a BG2 override
+    // without setting the older Continuous_BG2_* local.
+    OUTER_SET has_ce_override = GAME_IS ~eet~ AND (STRING_LENGTH ~%ce_actor%~ > 0) AND (STRING_LENGTH ~%ce_override%~ > 0) AND FILE_EXISTS_IN_GAME ~%ce_override%.BCS~
+    ACTION_IF has_mo OR has_ce OR has_ce_override BEGIN
       OUTER_TEXT_SPRINT continuous_portrait_spell ~%portrait%P~
       COPY ~%MOD_FOLDER%/spells/a7_pxxx.spl~ ~override/%continuous_portrait_spell%.spl~
         LPF ALTER_SPELL_EFFECT_RESREF
@@ -113,6 +118,9 @@ DEFINE_ACTION_FUNCTION CHANGE_NPC_PORTRAIT
       END
       ACTION_IF has_ce BEGIN
         EXTEND_TOP ~%ce_script%.BCS~ ~%MOD_FOLDER%/scripts/continuous_end_portrait.baf~ EVAL
+      END
+      ACTION_IF has_ce_override BEGIN
+        EXTEND_TOP ~%ce_override%.BCS~ ~%MOD_FOLDER%/scripts/continuous_end_actor_portrait.baf~ EVAL
       END
     END
   END

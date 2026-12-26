@@ -63,6 +63,8 @@ END
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~SNEMILY~
+  ce_override = ~X3EMI~
+  ce_actor = ~X3mily~
   source_dir = ~party_bg2_mods~
   cre_file_1 = ~X3EMI.cre~
   cre_file_2 = ~X3EMI25.cre~
@@ -71,6 +73,8 @@ END
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~SNHELGA~
+  ce_override = ~X3HEL~
+  ce_actor = ~X3Helga~
   source_dir = ~party_bg2_mods~
   cre_file_1 = ~X3HEL.cre~
   cre_file_2 = ~X3HEL25.cre~
@@ -79,6 +83,8 @@ END
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~SNKALE~
+  ce_override = ~X3KAL~
+  ce_actor = ~X3Kale~
   source_dir = ~party_bg2_mods~
   cre_file_1 = ~X3KAL.cre~
   cre_file_2 = ~X3KAL25.cre~
@@ -87,6 +93,8 @@ END
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~SNRECOR~
+  ce_override = ~X3REB~
+  ce_actor = ~X3Rec~
   source_dir = ~party_bg2_mods~
   cre_file_1 = ~X3REB.cre~
   cre_file_2 = ~X3REB25.cre~
@@ -95,6 +103,8 @@ END
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~SNVIENX~
+  ce_override = ~X3VIE~
+  ce_actor = ~X3Vien~
   source_dir = ~party_bg2_mods~
   cre_file_1 = ~X3VIE.cre~
   cre_file_2 = ~X3VIE25.cre~

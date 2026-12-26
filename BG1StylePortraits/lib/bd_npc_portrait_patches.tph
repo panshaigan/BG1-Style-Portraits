@@ -6,18 +6,27 @@ ACTION_IF (GAME_IS ~eet~) BEGIN
   COPY ~%MOD_FOLDER%/spells/a7_pxxx.spl~ ~override/%a7_portrait_change%.spl~
     LPF ALTER_SPELL_EFFECT_RESREF
       INT_VAR match_opcode = 107
-      STR_VAR match_resource = ~A7PORTM~ resource = ~A7_BLTHM~
+      STR_VAR match_resource = ~A7PORTM~ resource = ~NBAELOTM~
     END
 
     LPF ALTER_SPELL_EFFECT_RESREF
       INT_VAR match_opcode = 107
-      STR_VAR match_resource = ~A7PORTL~ resource = ~A7_BLTHL~
+      STR_VAR match_resource = ~A7PORTL~ resource = ~NBAELOTL~
     END
 
   ACTION_FOR_EACH script IN ~baeloth~ ~bdbaelot~ BEGIN
     ACTION_IF (FILE_EXISTS_IN_GAME ~%script%.bcs~) BEGIN
       EXTEND_TOP ~%script%.bcs~ ~%MOD_FOLDER%/scripts/portrait_change.baf~ EVAL
     END
+  END
+
+  LAF CHANGE_NPC_PORTRAIT
+  STR_VAR
+    portrait = ~NBAELOT~
+    ce_override = ~ZDBAES~
+    ce_actor = ~Baeloth~
+    cre_file_1 = ~ZDBAE.cre~
+    cre_file_2 = ~ZDBAE25.cre~
   END
 
   // Dorn ---

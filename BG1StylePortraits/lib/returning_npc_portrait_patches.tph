@@ -3,6 +3,8 @@ INCLUDE ~%MOD_FOLDER%/lib/npc_functions.tph~
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~NAJANTI~
+  ce_override = ~7XAJAN~
+  ce_actor = ~Ajantis~
   ce_script = ~C#AJAN~
   ce_name = ~Ajantis~
   source_dir = ~party_returning~
@@ -14,6 +16,8 @@ END
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~NALORA~
+  ce_override = ~7XALOR~
+  ce_actor = ~Alora~
   ce_script = ~cmalora~
   ce_name = ~Alora~
   source_dir = ~party_returning~
@@ -25,13 +29,15 @@ END
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~NBRANWE~
+  ce_override = ~7XBRAN~
+  ce_actor = ~Branwen~
   ce_script = ~O#BranS~
   ce_name = ~Branwen~
   source_dir = ~party_returning~
   cre_file_1 = ~o#bran.cre~
   cre_file_2 = ~o#bran25.cre~
   cre_file_3 = ~7xcre5.cre~
-  cre_file_3 = ~7xbran.cre~
+  cre_file_4 = ~7xbran.cre~
 END
 
 LAF CHANGE_NPC_PORTRAIT
@@ -48,6 +54,8 @@ END
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~NDYNAHE~
+  ce_override = ~L#DYN~
+  ce_actor = ~Dynaheir~
   source_dir = ~party_returning~
   cre_file_1 = ~l#dyn.cre~
   cre_file_2 = ~l#dyn25.cre~
@@ -64,6 +72,8 @@ END
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~NFALDOR~
+  ce_override = ~L#FAL~
+  ce_actor = ~Faldorn~
   source_dir = ~party_returning~
   cre_file_1 = ~l#fal.cre~
   cre_file_2 = ~l#fal25.cre~
@@ -84,6 +94,8 @@ END
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~NKHALID~
+  ce_override = ~L#KHA~
+  ce_actor = ~Khalid~
   source_dir = ~party_returning~
   cre_file_1 = ~l#kha.cre~
   cre_file_2 = ~l#kha25.cre~
@@ -113,6 +125,8 @@ END
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~NMONTAR~
+  ce_override = ~L#MON~
+  ce_actor = ~Montaron~
   source_dir = ~party_returning~
   cre_file_1 = ~l#mon.cre~
   cre_file_2 = ~l#mon25.cre~
@@ -138,6 +152,8 @@ END
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~NSHARTE~
+  ce_override = ~L#SHT~
+  ce_actor = ~SharTeel~
   source_dir = ~party_returning~
   cre_file_1 = ~l#sht.cre~
   cre_file_2 = ~l#sht25.cre~
@@ -180,6 +196,8 @@ END
 LAF CHANGE_NPC_PORTRAIT
 STR_VAR
   portrait = ~NXZAR~
+  ce_override = ~L#XZA~
+  ce_actor = ~Xzar~
   source_dir = ~party_returning~
   cre_file_1 = ~l#xza.cre~
   cre_file_2 = ~l#xza25.cre~
