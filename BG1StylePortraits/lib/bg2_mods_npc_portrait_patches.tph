@@ -281,9 +281,9 @@ ACTION_IF (GAME_IS ~bg2ee~) BEGIN
   END
 
   ACTION_IF (NOT GAME_IS ~eet~) BEGIN
-    COPY ~%MOD_FOLDER%/portraits/party_bg2/SNBRANDL.bmp~ ~override/SBRANDOL.bmp~
-    COPY ~%MOD_FOLDER%/portraits/party_bg2/SNBRANDM.bmp~ ~override/SBRANDOM.bmp~
-    COPY ~%MOD_FOLDER%/portraits/party_bg2/snbrandr.bmp~ ~override/sbrandor.bmp~
+    COPY ~%MOD_FOLDER%/portraits/party_bg2_mods/SNBRANDL.bmp~ ~override/SBRANDOL.bmp~
+    COPY ~%MOD_FOLDER%/portraits/party_bg2_mods/SNBRANDM.bmp~ ~override/SBRANDOM.bmp~
+    COPY ~%MOD_FOLDER%/portraits/party_bg2_mods/snbrandr.bmp~ ~override/sbrandor.bmp~
   END
 END
 

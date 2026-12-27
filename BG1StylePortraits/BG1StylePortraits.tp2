@@ -1,6 +1,6 @@
 BACKUP ~weidu_external/backup/BG1StylePortraits~
 AUTHOR ~shaigan~
-VERSION ~0.9.1~
+VERSION ~0.9.2~
 
 LANGUAGE ~English~
          ~english~
@@ -32,6 +32,9 @@ BEGIN @2001 // Enhanced BG1 NPC Portraits
   LABEL ~sha_BG1StylePortraits_EnhancedBG1~
   
   COPY ~%MOD_FOLDER%/portraits/party_bg1~ ~override~
+  ACTION_IF FILE_EXISTS_IN_GAME ~BDCLARA.cre~ BEGIN
+    INCLUDE ~%MOD_FOLDER%/lib/clara.tph~
+  END
 
 BEGIN @2101 // New BG2 NPC Portraits
   REQUIRE_PREDICATE GAME_IS ~bg2ee eet~ @1
@@ -43,6 +46,7 @@ BEGIN @2101 // New BG2 NPC Portraits
   COPY ~%MOD_FOLDER%/portraits/party_bg2_special~ ~override~
 
   INCLUDE ~%MOD_FOLDER%/lib/edwina.tph~
+  INCLUDE ~%MOD_FOLDER%/lib/clara.tph~
   INCLUDE ~%MOD_FOLDER%/lib/bd_npc_portrait_patches.tph~
 
 BEGIN @2201 // Mods: Returning NPC Portraits
@@ -69,3 +73,6 @@ BEGIN @2401 // Mods: BG2 NPC Portraits
   LABEL ~sha_BG1StylePortraits_BG2Mods~
 
   INCLUDE ~%MOD_FOLDER%/lib/bg2_mods_npc_portrait_patches.tph~
+  ACTION_IF FILE_EXISTS_IN_GAME ~YF_Clara.cre~ OR FILE_EXISTS_IN_GAME ~YF_Cla25.cre~ BEGIN
+    INCLUDE ~%MOD_FOLDER%/lib/clara.tph~
+  END

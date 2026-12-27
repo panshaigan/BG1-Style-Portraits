@@ -1,0 +1,24 @@
+INCLUDE ~%MOD_FOLDER%/lib/npc_functions.tph~
+
+// SoD and Living Clara can be installed without the BG2 portrait component.
+// YF_LITCL is Little Clara and OHHEX*.cre is the real Hexxat.
+LAF CHANGE_NPC_PORTRAIT
+STR_VAR
+  portrait = ~OHHEX~
+  source_dir = ~party_bg2~
+  cre_file_1 = ~BDCLARA.cre~
+  cre_file_2 = ~YF_Clara.cre~
+  cre_file_3 = ~YF_Cla25.cre~
+END
+
+// Clara posing as Hexxat in the Copper Coronet.
+LAF CHANGE_NPC_PORTRAIT
+STR_VAR
+  portrait = ~OHHEX~
+  cre_file_1 = ~OHHFAK8.cre~
+  cre_file_2 = ~OHHFAK9.cre~
+  cre_file_3 = ~OHHFAK10.cre~
+  cre_file_4 = ~OHHFAK11.cre~
+  cre_file_5 = ~OHHFAK13.cre~
+  cre_file_6 = ~OHHFAK15.cre~
+END
